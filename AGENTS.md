@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Documentation architecture
+- Keep this project a standalone documentation site; the uploaded Vytron source is reference material, not an application to migrate, so external services are not activated.
+- Keep documentation topics in the client-safe `src/lib/documentation.ts` catalogue and select articles with a shareable `doc` search parameter on the home route, because this is a single documentation-page experience.
