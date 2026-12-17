@@ -283,6 +283,10 @@ button:disabled { cursor: default; }
 .docs-footer { display: flex; justify-content: space-between; gap: 20px; font-size: 9px; color: var(--subtle); padding: 23px 0 28px; border-top: 1px solid var(--border); }
 .docs-footer > span:first-child { color: var(--muted-foreground); }
 .docs-footer > span:first-child > span { margin: 0 8px; color: var(--subtle); }
+.docs-footer { flex-wrap: wrap; align-items: center; }
+.official-links { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+.official-links a { display: inline-flex; align-items: center; gap: 4px; color: var(--muted-foreground); }
+.official-links a:hover { color: var(--primary); }
 .page-toc { position: sticky; top: 76px; align-self: start; padding: 43px 22px 0 0; }
 .page-toc h2 { font-size: 8px; color: var(--subtle); font-weight: 550; letter-spacing: 1.2px; margin: 0 0 19px; }
 .page-toc > a { display: block; font-size: 10px; line-height: 1.6; color: var(--muted-foreground); border-left: 1px solid var(--border); padding: 8px 0 8px 13px; }
