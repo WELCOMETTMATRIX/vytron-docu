@@ -7,7 +7,6 @@
 
 <p align="center">
   <a href="https://vytron-docu.lovable.app">🌐 Live Documentation</a> ·
-  <a href="https://lovable.dev/projects/977604ee-2c0f-4c25-9a7a-3fdde1ab4b3e">🛠️ Lovable Editor</a>
 </p>
 
 ---
